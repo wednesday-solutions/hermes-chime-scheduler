@@ -4,12 +4,13 @@
 
 Free social media scheduler for Hermes. Write a post with the agent, say when it should go out in
 your own words ("Tuesday at 9am", "tomorrow morning"), and Chime Scheduler publishes it to LinkedIn,
-X, YouTube, Bluesky, Mastodon, Google Business Profile, WordPress, Hashnode, Dev.to, Telegram, Slack,
-Discord, Nostr or Lemmy at that time. The exact time in your time zone is echoed back so you can
+X, YouTube, Pinterest, Google Business Profile, Bluesky, Mastodon, WordPress, Hashnode, Dev.to, Slack,
+Discord, Telegram, Nostr or Lemmy at that time. The exact time in your time zone is echoed back so you can
 catch a mistake before anything goes live.
 
 Free forever on every network except X (5 cents a post, because X charges apps per post). No API
-key, no channel limit. The first time you post to a network, the agent gives you a link to sign in.
+key, no channel limit. For 5 channels, Buffer costs $30 a month, Postiz $29 and Sprout Social $99
+(list prices for 1 user, billed monthly, checked 11 Dec 2026). The first time you post to a network, the agent gives you a link to sign in.
 
 This package connects Hermes to Chime Scheduler's hosted MCP server at
 `https://schedule.getchime.co/mcp` (Streamable HTTP, OAuth) and adds one skill,
@@ -84,7 +85,7 @@ link on any device, and follow Hermes's prompts. An unattended run never waits f
 
 With `trust: untrusted`, Hermes asks you before every write tool.
 
-Networks: LinkedIn (personal profiles), X, YouTube, Bluesky, Mastodon, Google Business Profile,
+Networks: LinkedIn (personal profiles), X, YouTube, Pinterest (business accounts), Bluesky, Mastodon, Google Business Profile,
 WordPress, Hashnode, Dev.to, Telegram, Slack, Discord, Nostr and Lemmy. Every network is free
 except X (5 cents a post, 75 cents with a link).
 

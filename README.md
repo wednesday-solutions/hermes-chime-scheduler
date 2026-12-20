@@ -4,7 +4,7 @@
 
 Free social media scheduler for Hermes. Write a post with the agent, say when it should go out in
 your own words ("Tuesday at 9am", "tomorrow morning"), and Chime Scheduler publishes it to LinkedIn,
-X, YouTube, Pinterest, Google Business Profile, Bluesky, Mastodon, WordPress, Hashnode, Dev.to, Slack,
+X, Facebook Pages, Instagram, Threads, YouTube, Pinterest, Google Business Profile, Bluesky, Mastodon, WordPress, Hashnode, Dev.to, Slack,
 Discord, Telegram, Nostr or Lemmy at that time. The exact time in your time zone is echoed back so you can
 catch a mistake before anything goes live.
 
@@ -85,8 +85,8 @@ link on any device, and follow Hermes's prompts. An unattended run never waits f
 
 With `trust: untrusted`, Hermes asks you before every write tool.
 
-Networks: LinkedIn (personal profiles), X, YouTube, Pinterest (business accounts), Bluesky, Mastodon, Google Business Profile,
-WordPress, Hashnode, Dev.to, Telegram, Slack, Discord, Nostr and Lemmy. Every network is free
+Networks: LinkedIn (personal profiles), X, Facebook Pages, Instagram, Threads, YouTube, Pinterest (business accounts), Bluesky, Mastodon, Google Business Profile,
+WordPress, Hashnode, Dev.to, Telegram, Slack, Discord, Nostr and Lemmy (18 networks). Every network is free
 except X (5 cents a post, 75 cents with a link).
 
 ## Disclosure
